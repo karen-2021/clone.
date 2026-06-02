@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "914983602018",
+    "project_id": "nequiclone",
+    "storage_bucket": "nequiclone.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914983602018:android:7aa66d8eebde1c62484e3b",
+        "android_client_info": {
+          "package_name": "com.example.clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVj_aeOVh930uh3rC24uITvvs5Syn0uaw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
